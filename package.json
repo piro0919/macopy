@@ -43,7 +43,7 @@
     "knip": "^6.56.0",
     "lefthook": "2.3.3",
     "prettier": "3.10.3",
-    "secretlint": "13.1.0",
+    "secretlint": "14.1.0",
     "stylelint": "16.26.1",
     "stylelint-config-css-modules": "4.7.0",
     "stylelint-config-recommended": "15.0.0",
