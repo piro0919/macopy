@@ -23,10 +23,10 @@
     "@types/node": "20.19.43",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@typescript-eslint/eslint-plugin": "8.76.0",
-    "@typescript-eslint/parser": "8.76.0",
+    "@typescript-eslint/eslint-plugin": "8.77.0",
+    "@typescript-eslint/parser": "8.77.0",
     "@uphold/commitlint-config": "1.1.1",
-    "@vitejs/plugin-react": "6.3.1",
+    "@vitejs/plugin-react": "6.4.0",
     "dotenv-cli": "11.1.0",
     "eslint": "^9.39.5",
     "eslint-config-prettier": "10.2.0",
@@ -40,7 +40,7 @@
     "eslint-plugin-react-hooks": "5.2.0",
     "eslint-plugin-security": "3.0.1",
     "eslint-plugin-unused-imports": "4.4.1",
-    "knip": "^6.56.2",
+    "knip": "^6.57.0",
     "lefthook": "2.3.3",
     "prettier": "3.10.3",
     "secretlint": "13.1.0",
@@ -52,7 +52,7 @@
     "stylelint-high-performance-animation": "1.11.0",
     "stylelint-order": "6.0.4",
     "typescript": "5.9.3",
-    "vite": "8.4.4"
+    "vite": "8.4.5"
   },
   "keywords": [
     "clipboard",
